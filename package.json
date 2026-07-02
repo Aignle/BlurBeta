@@ -1,0 +1,42 @@
+{
+  "name": "blur-beta",
+  "version": "0.1.0",
+  "private": true,
+  "description": "ViewerTap Blur Beta handoff with LiveTap-connected blur and flip testing scripts.",
+  "workspaces": [
+    "apps/*",
+    "packages/*",
+    "packages/modules/*"
+  ],
+  "scripts": {
+    "build": "tsc -b",
+    "clean": "tsc -b --clean && rimraf apps/*/dist packages/**/dist",
+    "dev:engine": "tsx watch apps/engine/src/index.ts",
+    "dev:agent": "tsx watch apps/agent/src/index.ts",
+    "start:engine": "node apps/engine/dist/index.js",
+    "start:agent": "node apps/agent/dist/index.js",
+    "bundle:agent": "powershell -ExecutionPolicy Bypass -File .\\scripts\\agent-oneclick\\Build-AgentBundle.ps1",
+    "smoke": "powershell -ExecutionPolicy Bypass -File .\\scripts\\smoke\\Smoke-Stack.ps1",
+    "preflight": "powershell -ExecutionPolicy Bypass -File .\\scripts\\ops\\Preflight-Engine.ps1",
+    "rehearsal:galaxy": "node .\\scripts\\ops\\Rehearse-Galaxy.mjs",
+    "tiktok:live-check": "node .\\scripts\\ops\\TikTok-Live-Check.mjs",
+    "backup:db": "powershell -ExecutionPolicy Bypass -File .\\scripts\\ops\\Backup-EngineDb.ps1",
+    "blur:bridge": "node .\\scripts\\ops\\BlurOverlayBridge.mjs",
+    "test": "vitest run",
+    "lint": "echo \"add eslint when desired\""
+  },
+  "engines": {
+    "node": ">=20.10"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.0",
+    "rimraf": "^5.0.5",
+    "tsx": "^4.7.0",
+    "typescript": "^5.4.0",
+    "vitest": "^1.4.0"
+  },
+  "dependencies": {
+    "obs-websocket-js": "^5.0.8",
+    "serialport": "^13.0.0"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "name": "@sie/engine",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc -b",
+    "start": "node dist/index.js",
+    "dev": "tsx watch src/index.ts"
+  },
+  "dependencies": {
+    "@fastify/formbody": "^7.4.0",
+    "@sie/core": "0.1.0",
+    "@sie/db": "0.1.0",
+    "@sie/module-curse": "0.1.0",
+    "@sie/module-walkon": "0.1.0",
+    "@sie/shared": "0.1.0",
+    "dotenv": "^16.4.5",
+    "fastify": "^4.26.0",
+    "tiktok-live-connector": "^1.2.3",
+    "tmi.js": "^1.8.5"
+  },
+  "devDependencies": {
+    "@types/tmi.js": "^1.8.6"
+  }
+}

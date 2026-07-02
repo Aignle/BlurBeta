@@ -1,0 +1,15 @@
+{
+  "name": "@sie/core",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "main": "dist/index.js",
+  "exports": {
+    ".": "./dist/index.js"
+  },
+  "dependencies": {
+    "@sie/shared": "file:../shared",
+    "pino": "^8.19.0",
+    "pino-pretty": "^11.0.0"
+  }
+}

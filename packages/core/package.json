@@ -1,0 +1,15 @@
+{
+  "name": "@sie/core",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": { ".": "./dist/index.js" },
+  "scripts": { "build": "tsc -b" },
+  "dependencies": {
+    "@sie/shared": "0.1.0",
+    "pino": "^8.19.0",
+    "pino-pretty": "^11.0.0"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "artifactId": "blur-flip-beta-windows",
+  "toolSlug": "blur-interaction-tool",
+  "name": "Blur Flip Beta",
+  "channel": "closed-beta",
+  "version": "0.1.0",
+  "platform": "windows-x64",
+  "status": "release-asset",
+  "filename": "Blur-Flip-Beta-windows-x64.zip",
+  "sizeBytes": 140937018,
+  "sha256": "6893c347b0621e2146834912a5e89cd70d24a3166e6b919ff2b2f6b961f4b41d",
+  "generatedAtUtc": "2026-06-29T23:55:59.1275350Z",
+  "note": "Closed beta artifact is attached to the GitHub Release, not committed to git."
+}

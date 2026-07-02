@@ -1,0 +1,12 @@
+{
+  "files": [],
+  "references": [
+    { "path": "./packages/shared" },
+    { "path": "./packages/core" },
+    { "path": "./packages/db" },
+    { "path": "./packages/modules/curse" },
+    { "path": "./packages/modules/walkon" },
+    { "path": "./apps/engine" },
+    { "path": "./apps/agent" }
+  ]
+}

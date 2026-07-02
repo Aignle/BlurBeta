@@ -1,0 +1,27 @@
+node_modules/
+dist/
+.tsbuildinfo
+*.tsbuildinfo
+
+# Local data + secrets
+.env
+.env.local
+data/
+*.sqlite
+*.sqlite-journal
+logs/
+*.log
+Blur screen/
+release/agent-oneclick/.env
+release/agent-oneclick/dist/
+release/agent-oneclick/node_modules/
+release/agent-oneclick/package-lock.json
+release/agent-oneclick.zip
+release/agent-oneclick.env.backup
+release/blur-flip-beta/*.zip
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
